@@ -15,9 +15,9 @@ NPU face detection and GPU smoothing/whitening are optional abilities, off by de
 | Tests | 49 pytest files (pure-Python, GTK and board-only) |
 | Demo video | [Feishu](https://quectel.feishu.cn/wiki/DarawV37OiDQBQkPHAgct74KnGc) · [52 s MP4](https://github.com/Trystwo/demo-video-player/releases/download/v1.1.1/video-player-m5-demo-v3.mp4) |
 
-![Home page](docs/evidence/ui-v5-home-1280x768.png)
+![Home page](docs/evidence/ui-v5-home-en-1280x768.png)
 
-*Board screenshot (1280×768, 2026-11-27): the home page — a continue-watching hero with a real CTA, history cards with progress hairlines and recently-added posters, all built from the scanned library and watch history.*
+*Board screenshot, English UI (1280×768, 2026-11-27): the home page — a continue-watching hero with a real CTA, continue-watching cards with progress hairlines and recently-added posters, all built from the scanned library and watch history.*
 
 **Status.** The browse shell, player page, settings page and recent page are deployed and accepted on the board with the real VPU decoder and GPU beauty path. Touch taps, drag & drop, the folder picker, the sort popover and VP9/AV1/4K files are still unverified by hand — see [Limitations](#limitations).
 
