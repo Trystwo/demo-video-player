@@ -15,7 +15,7 @@ NPU 人脸检测与 GPU 磨皮美白是可选能力，默认关闭；`--demo` �
 | 测试 | 49 个 pytest 文件（纯 Python、GTK 与板端用例） |
 | 演示视频 | [飞书](https://quectel.feishu.cn/wiki/DarawV37OiDQBQkPHAgct74KnGc) · [52 秒 MP4](https://github.com/Trystwo/demo-video-player/releases/download/v1.1.1/video-player-m5-demo-v3.mp4) |
 
-![首页](docs/evidence/ui-v5-home-1280x768.png)
+![首页](docs/evidence/ui-v5-home-zh-1280x768.png)
 
 *板端实拍，中文界面（1280×768，2026-11-27）：首页——最近观看主视觉带真实「继续观看」CTA，下面是带进度细线的继续观看卡片与「最近添加」海报，数值全部来自扫描到的片库与观看历史。*
 
